@@ -63,9 +63,7 @@ int main(){
         printf("1. Ver productos\n2. Agregar producto\n3. Ver carrito\n4. Confirmar pedido\n5. Salir\n");
         printf("Opcion: ");
         scanf("%d",&op);
-
-        system("cls || clear"); // limpiar pantalla (funciona en Windows y Linux)
-
+        
         switch(op){
             case 1: verProductos(); break;
             case 2: agregar(); break;
